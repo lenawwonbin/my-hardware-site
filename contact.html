@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Request a Quote | MetalWorksPro</title>
+    <meta name="description" content="Submit your RFQ for custom metal parts. Upload your drawings and get a response within 24 hours.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style> body { font-family: 'Inter', sans-serif; } </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-blue-900">
+                MetalWorks<span class="text-orange-500">Pro</span>
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-orange-500">Home</a>
+                <a href="capabilities.html" class="text-gray-700 hover:text-orange-500">Capabilities</a>
+                <a href="cases.html" class="text-gray-700 hover:text-orange-500">Cases</a>
+                <a href="contact.html" class="text-orange-500 font-semibold">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="py-16">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h1 class="text-4xl md:text-5xl font-bold text-blue-900">Request a Quote</h1>
+                    <p class="text-gray-600 mt-4">Fill out the form below. Our engineering team typically responds within 24 business hours.</p>
+                    <p class="text-sm text-red-600 mt-2 font-semibold">🔒 Your drawings are protected by NDA and deleted after quoting.</p>
+                </div>
+
+                <!-- Formspree Integration -->
+                <!-- IMPORTANT: Replace YOUR_FORMSPREE_ENDPOINT_HERE with your actual Formspree endpoint -->
+                <form action="https://formspree.io/f/xgogvwaq" method="POST" enctype="multipart/form-data" class="bg-white p-8 md:p-12 rounded-xl shadow-2xl space-y-8">
+                    
+                    <!-- Contact Info Grid -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                            <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Business Email *</label>
+                            <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="company" class="block text-sm font-medium text-gray-700 mb-1">Company Name *</label>
+                            <input type="text" id="company" name="company" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone / WhatsApp</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <!-- File Upload -->
+                    <div>
+                        <label for="drawing" class="block text-sm font-medium text-gray-700 mb-1">Upload Drawings (PDF, DWG, STP, ZIP) *</label>
+                        <input type="file" id="drawing" name="drawing" required accept=".pdf,.dwg,.step,.stp,.iges,.igs,.zip" class="w-full px-4 py-2 border border-gray-300 rounded-lg file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-orange-50 file:text-orange-700 hover:file:bg-orange-100">
+                        <p class="text-xs text-gray-500 mt-1">Max file size: 25MB. You can upload multiple files by compressing them into a ZIP.</p>
+                    </div>
+
+                    <!-- Project Details -->
+                    <div>
+                        <label for="material" class="block text-sm font-medium text-gray-700 mb-1">Material Requirements</label>
+                        <input type="text" id="material" name="material" placeholder="e.g., Stainless Steel 304, Aluminum 6061-T6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="quantity" class="block text-sm font-medium text-gray-700 mb-1">Estimated Quantity *</label>
+                            <select id="quantity" name="quantity" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                                <option value="">Select...</option>
+                                <option>Prototype (1-10 pcs)</option>
+                                <option>Low Volume (10-500 pcs)</option>
+                                <option>Medium Volume (500-5,000 pcs)</option>
+                                <option>High Volume (5,000+ pcs)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="deadline" class="block text-sm font-medium text-gray-700 mb-1">Target Completion Date</label>
+                            <input type="date" id="deadline" name="deadline" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                        </div>
+                    </div>
+
+                    <!-- Message -->
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Project Description / Additional Comments</label>
+                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent" placeholder="Please describe your project, tolerances, surface finish requirements, etc."></textarea>
+                    </div>
+
+                    <!-- NDA Checkbox -->
+                    <div class="flex items-start">
+                        <input id="nda" name="need_nda" type="checkbox" class="mt-1 h-4 w-4 text-orange-600 focus:ring-orange-500 border-gray-300 rounded">
+                        <label for="nda" class="ml-3 block text-sm text-gray-700">
+                           I require a Non-Disclosure Agreement (NDA) before discussing project details.
+                        </label>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-12 rounded-lg text-lg transition duration-300 transform hover:scale-105">
+                            Submit RFQ
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p>&copy; 2024 MetalWorksPro. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
