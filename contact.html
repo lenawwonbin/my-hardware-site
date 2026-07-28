@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Request a Quote | MetalWorksPro</title>
+    <title>Submit Your Drawing For Sourcing & Quotation | Red River Hardware </title>
     <meta name="description" content="Submit your RFQ for custom metal parts. Upload your drawings and get a response within 24 hours.">
     
     <!-- Tailwind CSS CDN -->
@@ -18,11 +18,12 @@
     <header class="bg-white shadow-md sticky top-0 z-50">
         <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
             <a href="index.html" class="text-2xl font-bold text-blue-900">
-                MetalWorks<span class="text-orange-500">Pro</span>
+                Red River <span class="text-orange-500">Hardware</span>
             </a>
             <div class="hidden md:flex space-x-8">
                 <a href="index.html" class="text-gray-700 hover:text-orange-500">Home</a>
                 <a href="capabilities.html" class="text-gray-700 hover:text-orange-500">Capabilities</a>
+                <a href="products.html" class="text-gray-700 hover:text-orange-500">Products</a>
                 <a href="cases.html" class="text-gray-700 hover:text-orange-500">Cases</a>
                 <a href="contact.html" class="text-orange-500 font-semibold">Contact</a>
             </div>
@@ -33,14 +34,15 @@
         <div class="container mx-auto px-6">
             <div class="max-w-4xl mx-auto">
                 <div class="text-center mb-12">
-                    <h1 class="text-4xl md:text-5xl font-bold text-blue-900">Request a Quote</h1>
-                    <p class="text-gray-600 mt-4">Fill out the form below. Our engineering team typically responds within 24 business hours.</p>
+                    <h1 class="text-4xl md:text-5xl font-bold text-blue-900">Submit Your Drawing For Sourcing & Quotation</h1>
+                    <p class="text-gray-600 mt-4">Upload your metal part drawings, we will match suitable certified factories and send competitive quotation within 24 hours.</p>
                     <p class="text-sm text-red-600 mt-2 font-semibold">🔒 Your drawings are protected by NDA and deleted after quoting.</p>
                 </div>
 
                 <!-- Formspree Integration -->
                 <!-- IMPORTANT: Replace YOUR_FORMSPREE_ENDPOINT_HERE with your actual Formspree endpoint -->
-                <form action="https://formspree.io/f/xgogvwaq" method="POST" enctype="multipart/form-data" class="bg-white p-8 md:p-12 rounded-xl shadow-2xl space-y-8">
+                <form name="rfq" method="POST" data-netlify="true" enctype="multipart/form-data" class="...">
+                     <input type="hidden" name="form-name" value="rfq">
                     
                     <!-- Contact Info Grid -->
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -52,6 +54,13 @@
                             <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Business Email *</label>
                             <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                         </div>
+                    </div>
+
+                    <div class="mb-4">
+                        <label class="block text-gray-700 mb-2 text-sm font-medium">Product / Item Name</label>
+                        <input type="text" id="product-field" name="product" 
+                               class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
+                               placeholder="Enter product name or item number">
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -69,7 +78,7 @@
                     <div>
                         <label for="drawing" class="block text-sm font-medium text-gray-700 mb-1">Upload Drawings (PDF, DWG, STP, ZIP) *</label>
                         <input type="file" id="drawing" name="drawing" required accept=".pdf,.dwg,.step,.stp,.iges,.igs,.zip" class="w-full px-4 py-2 border border-gray-300 rounded-lg file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-orange-50 file:text-orange-700 hover:file:bg-orange-100">
-                        <p class="text-xs text-gray-500 mt-1">Max file size: 25MB. You can upload multiple files by compressing them into a ZIP.</p>
+                        <p class="text-xs text-gray-500 mt-1">Max file size: 8MB per file. For drawings over 8MB, please email directly to: zhile_luo@163.com </p>
                     </div>
 
                     <!-- Project Details -->
@@ -123,8 +132,21 @@
     <!-- Footer -->
     <footer class="bg-gray-900 text-gray-400 py-12">
         <div class="container mx-auto px-6 text-center">
-            <p>&copy; 2024 MetalWorksPro. All Rights Reserved.</p>
+            <p>&copy; 2024 Red River Hardware. All Rights Reserved.</p>
         </div>
     </footer>
+
+    <script>
+    // 读取URL中的产品参数并自动填充到表单
+    window.addEventListener('DOMContentLoaded', function() {
+        const urlParams = new URLSearchParams(window.location.search);
+        const productName = urlParams.get('product');
+        const productField = document.getElementById('product-field');
+  
+        if (productName && productField) {
+            productField.value = decodeURIComponent(productName);
+        }
+    });
+    </script>
 </body>
-</html>
+</html>   
