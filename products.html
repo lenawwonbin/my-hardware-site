@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
@@ -6,37 +6,81 @@
   <title>Metal Products Catalog | Aluminum Brass Stainless Steel Zinc Alloy | China Sourcing Agent</title>
   <meta name="description" content="Full range of custom metal parts: aluminum die casting, brass hardware, stainless steel components, zinc alloy parts, lighting & kitchen metalware. Send your drawing for factory sourcing.">
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/i18n.js"></script>
 </head>
 <body class="font-sans text-gray-800">
 
-  <!-- 导航栏（与其他页面保持一致） -->
-  <nav class="bg-white shadow sticky top-0 z-50">
-    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
-      <a href="index.html" class="text-xl font-bold text-blue-900">Red River Hardware</a>
-      <div class="space-x-6 hidden md:flex">
-        <a href="index.html" class="hover:text-orange-500 transition">Home</a>
-        <a href="capabilities.html" class="hover:text-orange-500 transition">Capabilities</a>
-        <a href="products.html" class="text-orange-500 font-medium">Products</a>
-        <a href="cases.html" class="hover:text-orange-500 transition">Cases</a>
-        <a href="contact.html" class="hover:text-orange-500 transition">Contact</a>
-      </div>
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-bold text-blue-900 shrink-0">Red River<span class="text-orange-500"> Hardware </span></a>
+        <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.home">Home</a>
+                <a href="capabilities.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.capabilities">Capabilities</a>
+                <a href="products.html" class="text-orange-500 font-semibold transition duration-300" data-i18n="nav.products">Products</a>
+                <a href="cases.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.cases">Case Studies</a>
+                <a href="contact.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.contact">Contact</a>
+                <div class="relative" data-lang-switcher>
+  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
+    <span data-locale-display>English</span>
+    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
+  </div>
+</div>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+                <div class="relative md:hidden" data-lang-switcher>
+  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
+    <span data-locale-display>English</span>
+    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
+  </div>
+</div>
+            <button id="mobile-menu-button" class="focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white">
+        <a href="index.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.home">Home</a>
+        <a href="capabilities.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="products.html" class="block py-2 text-orange-500 font-semibold" data-i18n="nav.products">Products</a>
+        <a href="cases.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.cases">Case Studies</a>
+        <a href="contact.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.contact">Contact</a>
     </div>
-  </nav>
+</header>
 
-  <!-- 页面顶部横幅 -->
+<!-- 页面顶部横幅 -->
   <section class="bg-blue-900 text-white py-20">
     <div class="container mx-auto px-6 text-center">
-      <h1 class="text-4xl font-bold mb-4">Our Metal Product Range</h1>
-      <p class="max-w-2xl mx-auto text-gray-200">
-        Custom die casting, stamping & CNC metal parts. Click any product to send an inquiry directly.
-      </p>
+      <h1 class="text-4xl font-bold mb-4"><span data-i18n="products.title">Our Metal Product Range</span></h1>
+      <p class="max-w-2xl mx-auto text-gray-200"><span data-i18n="products.subtitle">Custom die casting, stamping & CNC metal parts. Click any product to send an inquiry directly.</span></p>
     </div>
   </section>
 
-  <!-- 1. Aluminum 铝制品 -->
+<!-- 1. Aluminum 铝制品 -->
   <section id="aluminum" class="py-16 bg-gray-50">
     <div class="container mx-auto px-6">
-      <h2 class="text-3xl font-bold text-blue-900 mb-2">Aluminum Die Casting Parts</h2>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2"><span data-i18n="products.aluTitle">Aluminum Die Casting Parts</span></h2>
       <p class="text-gray-600 mb-10 max-w-3xl">
         High precision aluminum alloy die castings for heat sinks, pipe fittings, furniture hardware & automotive components.
       </p>
@@ -81,13 +125,11 @@
     </div>
   </section>
 
-  <!-- 2. Brass 铜制品 -->
+<!-- 2. Brass 铜制品 -->
   <section id="brass" class="py-16 bg-white">
     <div class="container mx-auto px-6">
-      <h2 class="text-3xl font-bold text-blue-900 mb-2">Brass Hardware & Fittings</h2>
-      <p class="text-gray-600 mb-10 max-w-3xl">
-        Precision brass bathroom hardware, handles, hooks & sanitary fittings with polished / plated finish options.
-      </p>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2"><span data-i18n="products.brassTitle">Brass Hardware & Fittings</span></h2>
+      <p class="text-gray-600 mb-10 max-w-3xl"><span data-i18n="products.brassDesc">Precision brass bathroom hardware, handles, hooks & sanitary fittings with polished / plated finish options.</span></p>
       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
         <a href="contact.html?product=Brass%20Coat%20Hook%20A" class="bg-gray-50 rounded shadow p-3 text-center no-underline text-inherit hover:shadow-lg transition">
           <picture><source srcset="assets/images/products/brass/brass-coat-hook-a.webp" type="image/webp"><img loading="lazy" src="assets/images/products/brass/brass-coat-hook-a.jpg" alt="Brass coat hook" class="w-full h-32 object-contain mb-2"></picture>
@@ -125,13 +167,11 @@
     </div>
   </section>
 
-  <!-- 3. Kitchen & Home 厨具家居 -->
+<!-- 3. Kitchen & Home 厨具家居 -->
   <section id="kitchen" class="py-16 bg-gray-50">
     <div class="container mx-auto px-6">
-      <h2 class="text-3xl font-bold text-blue-900 mb-2">Kitchen & Home Metal Products</h2>
-      <p class="text-gray-600 mb-10 max-w-3xl">
-        Cast iron baking trays, cookware parts, candle holders, decorative ornaments & household hardware.
-      </p>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2"><span data-i18n="products.kitchenTitle">Kitchen & Home Metal Products</span></h2>
+      <p class="text-gray-600 mb-10 max-w-3xl"><span data-i18n="products.kitchenDesc">Cast iron baking trays, cookware parts, candle holders, decorative ornaments & household hardware.</span></p>
       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
         <a href="contact.html?product=Cast%20Iron%20Baking%20Tray%20A" class="bg-white rounded shadow p-3 text-center no-underline text-inherit hover:shadow-lg transition">
           <picture><source srcset="assets/images/products/kitchen/baking-tray-a.webp" type="image/webp"><img loading="lazy" src="assets/images/products/kitchen/baking-tray-a.jpg" alt="Cast iron baking tray" class="w-full h-32 object-contain mb-2"></picture>
@@ -229,13 +269,11 @@
     </div>
   </section>
 
-  <!-- 4. Lighting 照明配件 -->
+<!-- 4. Lighting 照明配件 -->
   <section id="lighting" class="py-16 bg-white">
     <div class="container mx-auto px-6">
-      <h2 class="text-3xl font-bold text-blue-900 mb-2">Lighting & Heat Sink Components</h2>
-      <p class="text-gray-600 mb-10 max-w-3xl">
-        Aluminum heat sinks, lamp bases, bulb sockets & automotive lighting parts with high thermal performance.
-      </p>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2"><span data-i18n="products.lightingTitle">Lighting & Heat Sink Components</span></h2>
+      <p class="text-gray-600 mb-10 max-w-3xl"><span data-i18n="products.lightingDesc">Aluminum heat sinks, lamp bases, bulb sockets & automotive lighting parts with high thermal performance.</span></p>
       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
         <a href="contact.html?product=Automotive%20Bulb%20Base" class="bg-gray-50 rounded shadow p-3 text-center no-underline text-inherit hover:shadow-lg transition">
           <picture><source srcset="assets/images/products/lighting/Automotive-bulb-base.webp" type="image/webp"><img loading="lazy" src="assets/images/products/lighting/Automotive-bulb-base.jpg" alt="Automotive bulb base" class="w-full h-32 object-contain mb-2"></picture>
@@ -261,13 +299,11 @@
     </div>
   </section>
 
-  <!-- 5. Stainless Steel 不锈钢 -->
+<!-- 5. Stainless Steel 不锈钢 -->
   <section id="stainless-steel" class="py-16 bg-gray-50">
     <div class="container mx-auto px-6">
-      <h2 class="text-3xl font-bold text-blue-900 mb-2">Stainless Steel Parts & Hardware</h2>
-      <p class="text-gray-600 mb-10 max-w-3xl">
-        304 / 316 stainless steel bathroom accessories, towel racks, hinges, hose clamps & valve components.
-      </p>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2"><span data-i18n="products.ssTitle">Stainless Steel Parts & Hardware</span></h2>
+      <p class="text-gray-600 mb-10 max-w-3xl"><span data-i18n="products.ssDesc">304 / 316 stainless steel bathroom accessories, towel racks, hinges, hose clamps & valve components.</span></p>
       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
         <a href="contact.html?product=304%20Brushed%20Stainless%20Steel%20Shelf%20A" class="bg-white rounded shadow p-3 text-center no-underline text-inherit hover:shadow-lg transition">
           <picture><source srcset="assets/images/products/stainless-steel/304-brushed-shelf-a.webp" type="image/webp"><img loading="lazy" src="assets/images/products/stainless-steel/304-brushed-shelf-a.jpg" alt="304 brushed shelf" class="w-full h-32 object-contain mb-2"></picture>
@@ -317,13 +353,11 @@
     </div>
   </section>
 
-  <!-- 6. Zinc Alloy 锌合金 -->
+<!-- 6. Zinc Alloy 锌合金 -->
   <section id="zinc-alloy" class="py-16 bg-white">
     <div class="container mx-auto px-6">
-      <h2 class="text-3xl font-bold text-blue-900 mb-2">Zinc Alloy Die Casting Hardware</h2>
-      <p class="text-gray-600 mb-10 max-w-3xl">
-        Zinc alloy furniture handles, bathroom hardware, pipe fittings & decorative parts with chrome / bronze finish.
-      </p>
+      <h2 class="text-3xl font-bold text-blue-900 mb-2"><span data-i18n="products.zincTitle">Zinc Alloy Die Casting Hardware</span></h2>
+      <p class="text-gray-600 mb-10 max-w-3xl"><span data-i18n="products.zincDesc">Zinc alloy furniture handles, bathroom hardware, pipe fittings & decorative parts with chrome / bronze finish.</span></p>
       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-4">
         <a href="contact.html?product=Zinc%20Alloy%20Bronze%20Handle" class="bg-gray-50 rounded shadow p-3 text-center no-underline text-inherit hover:shadow-lg transition">
           <picture><source srcset="assets/images/products/zinc-alloy/zinc-alloy-bronze-handle.webp" type="image/webp"><img loading="lazy" src="assets/images/products/zinc-alloy/zinc-alloy-bronze-handle.jpg" alt="Zinc alloy bronze handle" class="w-full h-32 object-contain mb-2"></picture>
@@ -381,25 +415,32 @@
     </div>
   </section>
 
-  <!-- 底部CTA -->
+<!-- 底部CTA -->
   <section class="py-16 bg-blue-900 text-white">
     <div class="container mx-auto px-6 text-center">
-      <h2 class="text-3xl font-bold mb-4">Need Custom Metal Parts?</h2>
-      <p class="mb-8 max-w-xl mx-auto text-gray-200">
-        Send us your drawings and specifications. We will match the right factory and send quotation within 24 hours.
-      </p>
-      <a href="contact.html" class="inline-block bg-orange-500 text-white px-8 py-3 rounded-lg font-medium hover:bg-orange-600 transition">
-        Get A Free Quote
-      </a>
+      <h2 class="text-3xl font-bold mb-4"><span data-i18n="products.bottomTitle">Need Custom Metal Parts?</span></h2>
+      <p class="mb-8 max-w-xl mx-auto text-gray-200"><span data-i18n="products.bottomDesc">Send us your drawings and specifications. We will match the right factory and send quotation within 24 hours.</span></p>
+      <a href="contact.html" class="inline-block bg-orange-500 text-white px-8 py-3 rounded-lg font-medium hover:bg-orange-600 transition"><span data-i18n="products.bottomCta">Get A Free Quote</span></a>
     </div>
   </section>
 
-  <!-- 页脚（与其他页面保持一致） -->
-  <footer class="bg-gray-900 text-gray-400 py-8">
-    <div class="container mx-auto px-6 text-center text-sm">
-      <p>&copy; 2026 Red River Hardware. All rights reserved. | China Metal Parts Sourcing Agent</p>
+<!-- 页脚（与其他页面保持一致） -->
+  <footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div><h3 class="text-xl font-bold text-white mb-4">Red River<span class="text-orange-500"> Hardware </span></h3><p class="text-sm" data-i18n="footer.tagline">Professional metal parts sourcing agent in Dongguan, matching reliable factories, controlling quality and delivery for overseas clients.</p></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.quickLinks">Quick Links</h4><ul class="space-y-2"><li><a href="capabilities.html" class="hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a></li><li><a href="cases.html" class="hover:text-orange-500" data-i18n="nav.cases">Case Studies</a></li><li><a href="contact.html" class="hover:text-orange-500" data-i18n="nav.contact">Contact</a></li></ul></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.contactInfo">Contact Info</h4><ul class="space-y-2 text-sm"><li>Email: zhile_luo@163.com</li><li>WhatsApp: +86 185 6615 8445</li><li data-i18n="footer.address">Address: Dongguan, Guangdong, China</li></ul></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.legal">Legal</h4><ul class="space-y-2"><li><a href="#" class="hover:text-orange-500" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.terms">Terms of Service</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.nda">NDA Agreement</a></li></ul></div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm"><p data-i18n="footer.copyright">(C) 2026 Red River Hardware. All Rights Reserved.</p></div>
     </div>
-  </footer>
-
+</footer>
+    <script>
+    (function(){var p=new URLSearchParams(window.location.search).get('lang');if(p&&window.__i18n)window.__i18n.switchTo(p)})();
+    </script>
 </body>
+<script>
+document.getElementById('mobile-menu-button').addEventListener('click',function(){document.getElementById('mobile-menu').classList.toggle('hidden')});
+</script>
 </html>

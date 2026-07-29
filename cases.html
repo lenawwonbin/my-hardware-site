@@ -3,68 +3,188 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Case Studies |Red River Hardware </title>
+    <title>Case Studies | Red River Hardware</title>
+    <meta name="description" content="Explore how Red River Hardware helped global clients transform complex metal part designs into high-quality finished products. Die casting, CNC, stamping case studies.">
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <style> body { font-family: 'Inter', sans-serif; } </style>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <script src="assets/js/i18n.js"></script>
 </head>
 <body class="bg-gray-50">
 
-    <!-- Header -->
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-bold text-blue-900">
-                Red River <span class="text-orange-500">Hardware</span>
-            </a>
-            <div class="hidden md:flex space-x-8">
-                <a href="index.html" class="text-gray-700 hover:text-orange-500">Home</a>
-                <a href="capabilities.html" class="text-gray-700 hover:text-orange-500">Capabilities</a>
-                <a href="products.html" class="text-gray-700 hover:text-orange-500">Products</a>
-                <a href="cases.html" class="text-orange-500 font-semibold">Cases</a>
-                <a href="contact.html" class="text-gray-700 hover:text-orange-500">Contact</a>
-            </div>
-        </nav>
-    </header>
-
-    <main class="py-16">
-        <div class="container mx-auto px-6">
-            <div class="text-center mb-12">
-                <h1 class="text-4xl md:text-5xl font-bold text-blue-900">Project Case Studies</h1>
-                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Explore how we've helped clients transform complex designs into high-quality finished products.</p>
-            </div>
-
-            <!-- Placeholder for Case Studies -->
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-                <!-- Case Card 1 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
-                    <img src="https://images.unsplash.com/photo-1598301257982-0cf01499abb2?q=80&w=1964&auto=format&fit=crop" alt="Automotive bracket" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
-                    <div class="p-8">
-                        <h3 class="text-2xl font-bold mb-2">Automotive Suspension Bracket</h3>
-                        <p class="text-gray-600 mb-4">Material: 6061-T6 Aluminum. Process: CNC Machining + Hard Anodizing. Challenge: Achieving tight tolerances while maintaining structural integrity.</p>
-                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-600">View Details (Coming Soon)</a>
-                    </div>
-                </div>
-
-                <!-- Case Card 2 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden group">
-                    <img src="https://images.unsplash.com/photo-1581092160613-1e7c6c4f9c7a?q=80&w=1974&auto=format&fit=crop" alt="Furniture hinge" class="w-full h-64 object-cover group-hover:scale-105 transition duration-300">
-                    <div class="p-8">
-                        <h3 class="text-2xl font-bold mb-2">Heavy-Duty Furniture Hinge</h3>
-                        <p class="text-gray-600 mb-4">Material: Stainless Steel 304. Process: Metal Stamping + Mirror Polishing. Challenge: High-volume production with consistent surface finish.</p>
-                        <a href="#" class="text-orange-500 font-semibold hover:text-orange-600">View Details (Coming Soon)</a>
-                    </div>
-                </div>
-            </div>
-            
-            <p class="text-center text-gray-500 mt-16">More case studies coming soon. Contact us to discuss your specific project needs.</p>
+<header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-bold text-blue-900 shrink-0">Red River<span class="text-orange-500"> Hardware </span></a>
+        <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.home">Home</a>
+                <a href="capabilities.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.capabilities">Capabilities</a>
+                <a href="products.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.products">Products</a>
+                <a href="cases.html" class="text-orange-500 font-semibold transition duration-300" data-i18n="nav.cases">Case Studies</a>
+                <a href="contact.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.contact">Contact</a>
+                <div class="relative" data-lang-switcher>
+  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
+    <span data-locale-display>English</span>
+    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
+  </div>
+</div>
         </div>
-    </main>
+        <div class="md:hidden flex items-center gap-2">
+                <div class="relative md:hidden" data-lang-switcher>
+  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
+    <span data-locale-display>English</span>
+    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
+  </div>
+</div>
+            <button id="mobile-menu-button" class="focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white">
+        <a href="index.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.home">Home</a>
+        <a href="capabilities.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="products.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.products">Products</a>
+        <a href="cases.html" class="block py-2 text-orange-500 font-semibold" data-i18n="nav.cases">Case Studies</a>
+        <a href="contact.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.contact">Contact</a>
+    </div>
+</header>
 
-    <!-- Footer -->
-    <footer class="bg-gray-900 text-gray-400 py-12">
+<main>
+    <section class="bg-blue-900 text-white py-16">
         <div class="container mx-auto px-6 text-center">
-            <p>&copy; 2024 MetalWorksPro. All Rights Reserved.</p>
+            <h1 class="text-4xl md:text-5xl font-bold" data-i18n="cases.title">Project Case Studies</h1>
+            <p class="text-gray-300 mt-4 max-w-2xl mx-auto" data-i18n="cases.subtitle">Explore how we have helped clients transform complex designs into high-quality finished products.</p>
         </div>
-    </footer>
+    </section>
+
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+
+                <!-- Case 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition border border-gray-100">
+                    <div class="relative h-56 bg-gray-200 flex items-center justify-center overflow-hidden">
+                        <picture><source srcset="assets/images/processes/die-casting/factory-loading-shipment-metal-castings.webp" type="image/webp"><img loading="lazy" src="assets/images/processes/die-casting/factory-loading-shipment-metal-castings.jpg" alt="Automotive suspension bracket production" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></picture>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-xs font-semibold bg-blue-100 text-blue-800 px-2 py-1 rounded"><span data-i18n="cases.tag.cnc">CNC Machining</span></span>
+                            <span class="text-xs font-semibold bg-green-100 text-green-800 px-2 py-1 rounded"><span data-i18n="cases.tag.anodizing">Anodizing</span></span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2" data-i18n="cases.case1Title">Automotive Suspension Bracket</h3>
+                        <p class="text-gray-600 text-sm mb-3" data-i18n="cases.case1Desc">Material: 6061-T6 Aluminum. Process: CNC Machining + Hard Anodizing. Successfully achieved tight tolerances while maintaining structural integrity for a European auto parts distributor.</p>
+                        <div class="flex items-center text-xs text-gray-500 gap-4">
+                            <span>Annual volume: 120,000 pcs</span>
+                            <span>Lead time: 25 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition border border-gray-100">
+                    <div class="relative h-56 bg-gray-200 flex items-center justify-center overflow-hidden">
+                        <picture><source srcset="assets/images/processes/die-casting/custom-metal-parts-sample-showroom.webp" type="image/webp"><img loading="lazy" src="assets/images/processes/die-casting/custom-metal-parts-sample-showroom.jpg" alt="Furniture hinge production" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></picture>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-xs font-semibold bg-purple-100 text-purple-800 px-2 py-1 rounded"><span data-i18n="cases.tag.stamping">Metal Stamping</span></span>
+                            <span class="text-xs font-semibold bg-yellow-100 text-yellow-800 px-2 py-1 rounded"><span data-i18n="cases.tag.polish">Mirror Polish</span></span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2" data-i18n="cases.case2Title">Heavy-Duty Furniture Hinge</h3>
+                        <p class="text-gray-600 text-sm mb-3" data-i18n="cases.case2Desc">Material: Stainless Steel 304. Process: Metal Stamping + Mirror Polishing. Delivered 50,000 units/month with consistent surface finish for a North American furniture brand.</p>
+                        <div class="flex items-center text-xs text-gray-500 gap-4">
+                            <span>Monthly volume: 50,000 pcs</span>
+                            <span>Lead time: 18 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition border border-gray-100">
+                    <div class="relative h-56 bg-gray-200 flex items-center justify-center overflow-hidden">
+                        <picture><source srcset="assets/images/processes/die-casting/high-pressure-aluminum-die-casting-machine.webp" type="image/webp"><img loading="lazy" src="assets/images/processes/die-casting/high-pressure-aluminum-die-casting-machine.jpg" alt="LED lighting heat sink" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></picture>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-xs font-semibold bg-orange-100 text-orange-800 px-2 py-1 rounded"><span data-i18n="cases.tag.diecast">Die Casting</span></span>
+                            <span class="text-xs font-semibold bg-teal-100 text-teal-800 px-2 py-1 rounded"><span data-i18n="cases.tag.powder">Powder Coating</span></span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2" data-i18n="cases.case3Title">LED Lighting Heat Sink</h3>
+                        <p class="text-gray-600 text-sm mb-3" data-i18n="cases.case3Desc">Material: A380 Aluminum Alloy. Process: Die Casting + Powder Coating. Optimized thermal design reduced material cost by 18% while meeting heat dissipation targets for a European lighting brand.</p>
+                        <div class="flex items-center text-xs text-gray-500 gap-4">
+                            <span>Annual volume: 200,000 pcs</span>
+                            <span>Lead time: 30 days</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Case 4 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden group hover:shadow-xl transition border border-gray-100">
+                    <div class="relative h-56 bg-gray-200 flex items-center justify-center overflow-hidden">
+                        <picture><source srcset="assets/images/processes/die-casting/metal-spectrometer-lab-workstation.webp" type="image/webp"><img loading="lazy" src="assets/images/processes/die-casting/metal-spectrometer-lab-workstation.jpg" alt="Bathroom hardware quality testing" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"></picture>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center gap-2 mb-3">
+                            <span class="text-xs font-semibold bg-indigo-100 text-indigo-800 px-2 py-1 rounded">Die Casting</span>
+                            <span class="text-xs font-semibold bg-pink-100 text-pink-800 px-2 py-1 rounded"><span data-i18n="cases.tag.electroplate">Electroplating</span></span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2" data-i18n="cases.case4Title">Bathroom Hardware Set</h3>
+                        <p class="text-gray-600 text-sm mb-3" data-i18n="cases.case4Desc">Material: Brass + Zinc Alloy. Process: Die Casting + Electroplating. Full bathroom accessory line (6 SKUs) developed from concept to delivery in 45 days for an Australian distributor.</p>
+                        <div class="flex items-center text-xs text-gray-500 gap-4">
+                            <span>Initial order: 15,000 sets</span>
+                            <span>Lead time: 45 days</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <p class="text-center text-gray-500 mt-12" data-i18n="cases.comingSoon">More case studies will be added soon. Contact us to discuss your specific project needs.</p>
+
+            <div class="text-center mt-8">
+                <a href="contact.html" class="inline-block bg-orange-500 text-white px-8 py-3 rounded-lg font-medium hover:bg-orange-600 transition" data-i18n="hero.cta">Get a Free Quote</a>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="bg-gray-900 text-gray-400 py-12">
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div><h3 class="text-xl font-bold text-white mb-4">Red River<span class="text-orange-500"> Hardware </span></h3><p class="text-sm" data-i18n="footer.tagline">Professional metal parts sourcing agent in Dongguan, matching reliable factories, controlling quality and delivery for overseas clients.</p></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.quickLinks">Quick Links</h4><ul class="space-y-2"><li><a href="capabilities.html" class="hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a></li><li><a href="cases.html" class="hover:text-orange-500" data-i18n="nav.cases">Case Studies</a></li><li><a href="contact.html" class="hover:text-orange-500" data-i18n="nav.contact">Contact</a></li></ul></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.contactInfo">Contact Info</h4><ul class="space-y-2 text-sm"><li>Email: zhile_luo@163.com</li><li>WhatsApp: +86 185 6615 8445</li><li data-i18n="footer.address">Address: Dongguan, Guangdong, China</li></ul></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.legal">Legal</h4><ul class="space-y-2"><li><a href="#" class="hover:text-orange-500" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.terms">Terms of Service</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.nda">NDA Agreement</a></li></ul></div>
+        </div>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm"><p data-i18n="footer.copyright">(C) 2026 Red River Hardware. All Rights Reserved.</p></div>
+    </div>
+</footer>
+<script>
+document.getElementById('mobile-menu-button').addEventListener('click',function(){document.getElementById('mobile-menu').classList.toggle('hidden')});
+(function(){var p=new URLSearchParams(window.location.search).get('lang');if(p&&window.__i18n)window.__i18n.switchTo(p)})();
+</script>
 </body>
 </html>

@@ -1,0 +1,187 @@
+/* ============================================================
+   Red River Hardware — Shared Stylesheet
+   ============================================================ */
+
+/* ── Base ── */
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ── Language Switcher ── */
+
+.lang-switch-btn {
+  cursor: pointer;
+  white-space: nowrap;
+  user-select: none;
+}
+
+.lang-dropdown {
+  animation: fadeIn 0.15s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-4px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* ── RTL (Arabic) ── */
+
+[dir="rtl"] .lang-dropdown {
+  right: auto;
+  left: 0;
+}
+
+[dir="rtl"] .space-x-8 > * + * {
+  margin-left: 0;
+  margin-right: 2rem;
+}
+
+[dir="rtl"] .space-x-6 > * + * {
+  margin-left: 0;
+  margin-right: 1.5rem;
+}
+
+[dir="rtl"] .md\:flex.space-x-8 {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .md\:flex.space-x-6 {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .text-left {
+  text-align: right;
+}
+
+[dir="rtl"] .text-right {
+  text-align: left;
+}
+
+[dir="rtl"] .ml-3 {
+  margin-left: 0;
+  margin-right: 0.75rem;
+}
+
+[dir="rtl"] .mr-4 {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+
+[dir="rtl"] .file\:mr-4::file-selector-button {
+  margin-right: 0;
+  margin-left: 1rem;
+}
+
+/* ── Print Styles ── */
+
+@media print {
+  header, footer, .no-print {
+    display: none !important;
+  }
+  body {
+    color: #000;
+    background: #fff;
+  }
+  a {
+    text-decoration: underline;
+    color: #000;
+  }
+  .container {
+    max-width: 100%;
+    padding: 0;
+  }
+}
+
+/* ── Form Enhancements ── */
+
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  ring: 2px solid #f97316;
+  border-color: transparent;
+}
+
+input[type="file"]::file-selector-button {
+  margin-right: 1rem;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  border: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: #fff7ed;
+  color: #c2410c;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+input[type="file"]::file-selector-button:hover {
+  background: #ffedd5;
+}
+
+/* ── Toast Notification ── */
+
+.toast {
+  position: fixed;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  padding: 1rem 1.5rem;
+  border-radius: 0.75rem;
+  color: #fff;
+  font-weight: 600;
+  font-size: 0.875rem;
+  z-index: 1000;
+  opacity: 0;
+  transform: translateY(1rem);
+  transition: opacity 0.3s, transform 0.3s;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  max-width: 400px;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.toast-success {
+  background: #059669;
+}
+
+.toast-error {
+  background: #dc2626;
+}
+
+/* ── Case Study Cards ── */
+
+.case-card:hover .case-overlay {
+  opacity: 1;
+}
+
+.case-overlay {
+  transition: opacity 0.3s ease;
+}
+
+/* ── Loading Spinner ── */
+
+.spinner {
+  display: inline-block;
+  width: 1.25rem;
+  height: 1.25rem;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* ── Mobile Navigation ── */
+
+#mobile-menu.show {
+  display: block !important;
+}

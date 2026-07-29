@@ -10,119 +10,167 @@
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
     <style> body { font-family: 'Inter', sans-serif; } </style>
+
+    <script src="assets/js/i18n.js"></script>
 </head>
 <body class="bg-gray-50">
 
     <!-- Header -->
-    <header class="bg-white shadow-md sticky top-0 z-50">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-            <a href="index.html" class="text-2xl font-bold text-blue-900">
-                Red River <span class="text-orange-500">Hardware</span>
-            </a>
-            <div class="hidden md:flex space-x-8">
-                <a href="index.html" class="text-gray-700 hover:text-orange-500">Home</a>
-                <a href="capabilities.html" class="text-gray-700 hover:text-orange-500">Capabilities</a>
-                <a href="products.html" class="text-gray-700 hover:text-orange-500">Products</a>
-                <a href="cases.html" class="text-gray-700 hover:text-orange-500">Cases</a>
-                <a href="contact.html" class="text-orange-500 font-semibold">Contact</a>
-            </div>
-        </nav>
-    </header>
+        <header class="bg-white shadow-md sticky top-0 z-50">
+    <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="index.html" class="text-2xl font-bold text-blue-900 shrink-0">Red River<span class="text-orange-500"> Hardware </span></a>
+        <div class="hidden md:flex items-center space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.home">Home</a>
+                <a href="capabilities.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.capabilities">Capabilities</a>
+                <a href="products.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.products">Products</a>
+                <a href="cases.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.cases">Case Studies</a>
+                <a href="contact.html" class="text-orange-500 font-semibold transition duration-300" data-i18n="nav.contact">Contact</a>
+                <div class="relative" data-lang-switcher>
+  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
+    <span data-locale-display>English</span>
+    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
+  </div>
+</div>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+                <div class="relative md:hidden" data-lang-switcher>
+  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
+    <span data-locale-display>English</span>
+    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+  </button>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
+    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
+  </div>
+</div>
+            <button id="mobile-menu-button" class="focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+            </button>
+        </div>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white">
+        <a href="index.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.home">Home</a>
+        <a href="capabilities.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a>
+        <a href="products.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.products">Products</a>
+        <a href="cases.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.cases">Case Studies</a>
+        <a href="contact.html" class="block py-2 text-orange-500 font-semibold" data-i18n="nav.contact">Contact</a>
+    </div>
+</header>
 
     <main class="py-16">
         <div class="container mx-auto px-6">
             <div class="max-w-4xl mx-auto">
                 <div class="text-center mb-12">
                     <h1 class="text-4xl md:text-5xl font-bold text-blue-900">Submit Your Drawing For Sourcing & Quotation</h1>
-                    <p class="text-gray-600 mt-4">Upload your metal part drawings, we will match suitable certified factories and send competitive quotation within 24 hours.</p>
+                    <p class="text-gray-600 mt-4"><span data-i18n="contact.subtitle">Upload your metal part drawings, we will match suitable certified factories and send competitive quotation within 24 hours.</span></p>
                     <p class="text-sm text-red-600 mt-2 font-semibold">🔒 Your drawings are protected by NDA and deleted after quoting.</p>
                 </div>
 
                 <!-- Formspree Integration -->
-                <!-- IMPORTANT: Replace YOUR_FORMSPREE_ENDPOINT_HERE with your actual Formspree endpoint -->
-                <form name="rfq" method="POST" data-netlify="true" enctype="multipart/form-data" class="...">
+                <div id="form-success" class="hidden bg-green-50 border border-green-300 rounded-lg p-6 text-center mb-8">
+                    <svg class="w-12 h-12 text-green-500 mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    <p class="text-green-800 font-semibold text-lg" data-i18n="contact.successMsg">Thank you! Your inquiry has been submitted. We will respond within 24 hours.</p>
+                </div>
+                <div id="form-error" class="hidden bg-red-50 border border-red-300 rounded-lg p-6 text-center mb-8">
+                    <p class="text-red-800 font-semibold" data-i18n="contact.errorMsg">Something went wrong. Please email us directly at zhile_luo@163.com.</p>
+                </div>
+                <form id="rfq-form" name="rfq" method="POST" data-netlify="true" class="bg-white rounded-xl shadow-lg p-8 space-y-6">
                      <input type="hidden" name="form-name" value="rfq">
                     
                     <!-- Contact Info Grid -->
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
-                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Full Name *</label>
+                            <label for="name" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.fullName">Full Name *</span></label>
                             <input type="text" id="name" name="name" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                         </div>
                         <div>
-                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Business Email *</label>
+                            <label for="email" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.email">Business Email *</span></label>
                             <input type="email" id="email" name="email" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                         </div>
                     </div>
 
                     <div class="mb-4">
-                        <label class="block text-gray-700 mb-2 text-sm font-medium">Product / Item Name</label>
+                        <label class="block text-gray-700 mb-2 text-sm font-medium"><span data-i18n="contact.product">Product / Item Name</span></label>
                         <input type="text" id="product-field" name="product" 
                                class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-orange-500"
-                               placeholder="Enter product name or item number">
+                               data-i18n-placeholder="contact.productPlaceholder" placeholder="Enter product name or item number">
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
-                            <label for="company" class="block text-sm font-medium text-gray-700 mb-1">Company Name *</label>
+                            <label for="company" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.company">Company Name *</span></label>
                             <input type="text" id="company" name="company" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                         </div>
                         <div>
-                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1">Phone / WhatsApp</label>
+                            <label for="phone" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.phone">Phone / WhatsApp</span></label>
                             <input type="tel" id="phone" name="phone" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                         </div>
                     </div>
 
                     <!-- File Upload -->
                     <div>
-                        <label for="drawing" class="block text-sm font-medium text-gray-700 mb-1">Upload Drawings (PDF, DWG, STP, ZIP) *</label>
+                        <label for="drawing" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.upload">Upload Drawings (PDF, DWG, STP, ZIP) *</span></label>
                         <input type="file" id="drawing" name="drawing" required accept=".pdf,.dwg,.step,.stp,.iges,.igs,.zip" class="w-full px-4 py-2 border border-gray-300 rounded-lg file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-orange-50 file:text-orange-700 hover:file:bg-orange-100">
-                        <p class="text-xs text-gray-500 mt-1">Max file size: 8MB per file. For drawings over 8MB, please email directly to: zhile_luo@163.com </p>
+                        <p class="text-xs text-gray-500 mt-1"><span data-i18n="contact.uploadHint">Max file size: 8MB per file. For drawings over 8MB, please email directly to: zhile_luo@163.com</span></p>
                     </div>
 
                     <!-- Project Details -->
                     <div>
-                        <label for="material" class="block text-sm font-medium text-gray-700 mb-1">Material Requirements</label>
-                        <input type="text" id="material" name="material" placeholder="e.g., Stainless Steel 304, Aluminum 6061-T6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
+                        <label for="material" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.material">Material Requirements</span></label>
+                        <input type="text" id="material" name="material" data-i18n-placeholder="contact.materialPlaceholder" placeholder="e.g., Stainless Steel 304, Aluminum 6061-T6" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                     </div>
 
                     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                         <div>
-                            <label for="quantity" class="block text-sm font-medium text-gray-700 mb-1">Estimated Quantity *</label>
+                            <label for="quantity" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.quantity">Estimated Quantity *</span></label>
                             <select id="quantity" name="quantity" required class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
-                                <option value="">Select...</option>
-                                <option>Prototype (1-10 pcs)</option>
-                                <option>Low Volume (10-500 pcs)</option>
-                                <option>Medium Volume (500-5,000 pcs)</option>
-                                <option>High Volume (5,000+ pcs)</option>
+                                <option value=""><span data-i18n="contact.select">Select...</span></option>
+                                <option><span data-i18n="contact.qtyProto">Prototype (1-10 pcs)</span></option>
+                                <option><span data-i18n="contact.qtyLow">Low Volume (10-500 pcs)</span></option>
+                                <option><span data-i18n="contact.qtyMid">Medium Volume (500-5,000 pcs)</span></option>
+                                <option><span data-i18n="contact.qtyHigh">High Volume (5,000+ pcs)</span></option>
                             </select>
                         </div>
                         <div>
-                            <label for="deadline" class="block text-sm font-medium text-gray-700 mb-1">Target Completion Date</label>
+                            <label for="deadline" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.deadline">Target Completion Date</span></label>
                             <input type="date" id="deadline" name="deadline" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent">
                         </div>
                     </div>
 
                     <!-- Message -->
                     <div>
-                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Project Description / Additional Comments</label>
-                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent" placeholder="Please describe your project, tolerances, surface finish requirements, etc."></textarea>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1"><span data-i18n="contact.message">Project Description / Additional Comments</span></label>
+                        <textarea id="message" name="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-orange-500 focus:border-transparent" data-i18n-placeholder="contact.messagePlaceholder" placeholder="Please describe your project, tolerances, surface finish requirements, etc."></textarea>
                     </div>
 
                     <!-- NDA Checkbox -->
                     <div class="flex items-start">
                         <input id="nda" name="need_nda" type="checkbox" class="mt-1 h-4 w-4 text-orange-600 focus:ring-orange-500 border-gray-300 rounded">
-                        <label for="nda" class="ml-3 block text-sm text-gray-700">
-                           I require a Non-Disclosure Agreement (NDA) before discussing project details.
-                        </label>
+                        <label for="nda" class="ml-3 block text-sm text-gray-700"><span data-i18n="contact.ndaCheckbox">I require a Non-Disclosure Agreement (NDA) before discussing project details.</span></label>
                     </div>
 
                     <!-- Submit Button -->
-                    <div class="text-center">
-                        <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-12 rounded-lg text-lg transition duration-300 transform hover:scale-105">
-                            Submit RFQ
-                        </button>
+                   <div class="text-center">
+                       <button type="submit" class="bg-orange-500 hover:bg-orange-600 text-white font-bold py-4 px-12 rounded-lg text-lg transition duration-300 transform hover:scale-105"><span data-i18n="contact.submit">Submit RFQ</span></button>
+                        <p class="text-xs text-gray-400 mt-3" data-i18n="contact.responseTime">We reply to all inquiries within 24 hours on business days.</p>
                     </div>
                 </form>
             </div>
@@ -131,10 +179,16 @@
 
     <!-- Footer -->
     <footer class="bg-gray-900 text-gray-400 py-12">
-        <div class="container mx-auto px-6 text-center">
-            <p>&copy; 2024 Red River Hardware. All Rights Reserved.</p>
+    <div class="container mx-auto px-6">
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div><h3 class="text-xl font-bold text-white mb-4">Red River<span class="text-orange-500"> Hardware </span></h3><p class="text-sm" data-i18n="footer.tagline">Professional metal parts sourcing agent in Dongguan, matching reliable factories, controlling quality and delivery for overseas clients.</p></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.quickLinks">Quick Links</h4><ul class="space-y-2"><li><a href="capabilities.html" class="hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a></li><li><a href="cases.html" class="hover:text-orange-500" data-i18n="nav.cases">Case Studies</a></li><li><a href="contact.html" class="hover:text-orange-500" data-i18n="nav.contact">Contact</a></li></ul></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.contactInfo">Contact Info</h4><ul class="space-y-2 text-sm"><li>Email: zhile_luo@163.com</li><li>WhatsApp: +86 185 6615 8445</li><li data-i18n="footer.address">Address: Dongguan, Guangdong, China</li></ul></div>
+            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.legal">Legal</h4><ul class="space-y-2"><li><a href="#" class="hover:text-orange-500" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.terms">Terms of Service</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.nda">NDA Agreement</a></li></ul></div>
         </div>
-    </footer>
+        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm"><p data-i18n="footer.copyright">(C) 2026 Red River Hardware. All Rights Reserved.</p></div>
+    </div>
+</footer>
 
     <script>
     // 读取URL中的产品参数并自动填充到表单
@@ -147,6 +201,42 @@
             productField.value = decodeURIComponent(productName);
         }
     });
+    </script>
+    
+    <script>
+    (function(){var p=new URLSearchParams(window.location.search).get('lang');if(p&&window.__i18n)window.__i18n.switchTo(p)})();
+    </script>
+    <script>
+    (function(){var p=new URLSearchParams(window.location.search).get('lang');if(p&&window.__i18n)window.__i18n.switchTo(p)})();
+    document.getElementById('mobile-menu-button').addEventListener('click',function(){document.getElementById('mobile-menu').classList.toggle('hidden')});
+    
+    var form = document.getElementById('rfq-form');
+    if(form) {
+        var success = document.getElementById('form-success');
+        var errEl = document.getElementById('form-error');
+        var btn = document.getElementById('submit-btn');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            var fd = new FormData(form);
+            btn.disabled = true;
+            var orig = btn.innerHTML;
+            btn.textContent = 'Sending...';
+            fetch('https://formspree.io/f/xgogvwaq', {
+                method: 'POST', body: fd,
+                headers: { 'Accept': 'application/json' }
+            })
+            .then(function(r) {
+                btn.disabled = false; btn.innerHTML = orig;
+                if(r.ok){ form.reset(); form.classList.add('hidden'); success.classList.remove('hidden'); }
+                else { errEl.classList.remove('hidden'); }
+            })
+            .catch(function() { errEl.classList.remove('hidden'); btn.disabled = false; btn.innerHTML = orig; });
+        });
+    }
+    var urlParams = new URLSearchParams(window.location.search);
+    var productName = urlParams.get('product');
+    var productField = document.getElementById('product-field');
+    if (productName && productField) { productField.value = decodeURIComponent(productName); }
     </script>
 </body>
 </html>   
