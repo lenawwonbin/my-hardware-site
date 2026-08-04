@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: shturl.cc/2gBmohgh28lOc5N5G0OXDBzRutnN
+Sitemap: https://lenawwonbin.github.io/my-hardware-site/sitemap.xml
