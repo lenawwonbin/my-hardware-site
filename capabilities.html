@@ -1,232 +1,212 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Metal Parts Sourcing & Manufacturing Capabilities | Red River Hardware </title>
-    <meta name="description" content="Full sourcing service for automotive, furniture metal hardware: die casting, CNC, stamping, lab testing & factory audit in Dongguan China.">
-    
-    <!-- Tailwind CSS CDN -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <style> body { font-family: 'Inter', sans-serif; } </style>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title data-i18n="title_capabilities">Manufacturing Capabilities | Kavuron</title>
+ <meta name="description" content="Full sourcing service for automotive, furniture metal hardware: die casting, CNC, stamping, lab testing & factory audit in Dongguan China.">
 
-    <script src="assets/js/i18n.js"></script>
-</head>
+ <!-- Tailwind CSS -->
+ <link rel="stylesheet" href="assets/css/tailwind.min.css">
+ <!-- Google Fonts -->
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="assets/css/style.css">
+ <style> body { font-family: 'Inter', sans-serif; } </style></head>
 <body class="bg-gray-50">
 
 <!-- Header (Same as index.html, slightly simplified for brevity) -->
 <header class="bg-white shadow-md sticky top-0 z-50">
-    <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="index.html" class="text-2xl font-bold text-blue-900 shrink-0">Red River<span class="text-orange-500"> Hardware </span></a>
-        <div class="hidden md:flex items-center space-x-8">
-                <a href="index.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.home">Home</a>
-                <a href="capabilities.html" class="text-orange-500 font-semibold transition duration-300" data-i18n="nav.capabilities">Capabilities</a>
-                <a href="products.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.products">Products</a>
-                <a href="cases.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.cases">Case Studies</a>
-                <a href="contact.html" class="text-gray-700 hover:text-orange-500 transition duration-300" data-i18n="nav.contact">Contact</a>
-                <div class="relative" data-lang-switcher>
-  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
-    <span data-locale-display>English</span>
+ <nav class="container mx-auto px-6 py-4 flex items-center justify-between">
+<a href="index.html" class="text-2xl font-bold text-blue-900 shrink-0">Kavuron</a>
+ <div class="hidden md:flex items-center space-x-8">
+ <a href="index.html" class="text-gray-700 hover:text-orange-500 transition duration-300"><span data-i18n="nav_home">Home</span></a>
+ <a href="capabilities.html" class="text-orange-500 font-semibold transition duration-300"><span data-i18n="nav_capabilities">Capabilities</span></a>
+ <a href="products.html" class="text-gray-700 hover:text-orange-500 transition duration-300"><span data-i18n="nav_products">Products</span></a>
+ <a href="cases.html" class="text-gray-700 hover:text-orange-500 transition duration-300"><span data-i18n="nav_cases">Case Studies</span></a>
+ <a href="contact.html" class="text-gray-700 hover:text-orange-500 transition duration-300"><span data-i18n="nav_contact">Contact</span></a>
+ </div>
+ <div class="flex items-center gap-2">
+ <div class="relative" id="lang-wrap">
+  <button type="button" onclick="toggleLanguageMenu(this)" aria-label="Select language" class="text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white transition flex items-center gap-1">
+    <span class="lang-btn-text">EN</span>
     <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
   </button>
-  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
-  </div>
+  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[140px]"></div>
 </div>
-        </div>
-        <div class="md:hidden flex items-center gap-2">
-                <div class="relative md:hidden" data-lang-switcher>
-  <button class="lang-switch-btn text-sm text-gray-600 hover:text-orange-500 px-3 py-1.5 rounded border border-gray-300 hover:border-orange-400 bg-white flex items-center gap-1.5 transition" onclick="toggleLangDropdown(this)">
-    <span data-locale-display>English</span>
-    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
-  </button>
-  <div class="lang-dropdown hidden absolute right-0 mt-1 bg-white border border-gray-200 rounded-lg shadow-lg py-1 z-50 min-w-[160px]">
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 font-semibold text-orange-600" onclick="switchLang('en')">English</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('zh')">中文</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('es')">Español</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('pt')">Português</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('fr')">Français</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('de')">Deutsch</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ru')">Русский</button>
-    <button class="w-full text-left px-4 py-2 text-sm hover:bg-gray-100 flex items-center gap-2 text-gray-700" onclick="switchLang('ar')">العربية</button>
-  </div>
-</div>
-            <button id="mobile-menu-button" class="focus:outline-none">
-                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
-            </button>
-        </div>
-    </nav>
-    <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white">
-        <a href="index.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.home">Home</a>
-        <a href="capabilities.html" class="block py-2 text-orange-500 font-semibold" data-i18n="nav.capabilities">Capabilities</a>
-        <a href="products.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.products">Products</a>
-        <a href="cases.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.cases">Case Studies</a>
-        <a href="contact.html" class="block py-2 text-gray-700 hover:text-orange-500" data-i18n="nav.contact">Contact</a>
-    </div>
+ <button type="button" id="mobile-menu-button" title="button" class="md:hidden focus:outline-none">
+ <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"/></svg>
+ </button>
+ </div>
+ </nav>
+ <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-white">
+ <a href="index.html" class="block py-2 text-gray-700 hover:text-orange-500"><span data-i18n="nav_home">Home</span></a>
+ <a href="capabilities.html" class="block py-2 text-orange-500 font-semibold"><span data-i18n="nav_capabilities">Capabilities</span></a>
+ <a href="products.html" class="block py-2 text-gray-700 hover:text-orange-500"><span data-i18n="nav_products">Products</span></a>
+ <a href="cases.html" class="block py-2 text-gray-700 hover:text-orange-500"><span data-i18n="nav_cases">Case Studies</span></a>
+ <a href="contact.html" class="block py-2 text-gray-700 hover:text-orange-500"><span data-i18n="nav_contact">Contact</span></a>
+ </div>
 </header>
 
+ <main>
+ <!-- Page Title -->
+ <section class="bg-blue-900 text-white py-16">
+ <div class="container mx-auto px-6 text-center">
+ <h1 class="text-4xl md:text-5xl font-bold"><span data-i18n="caps_page_title">Our Manufacturing Capabilities</span></h1>
+ <p class="text-gray-300 mt-4 max-w-2xl mx-auto" data-i18n="caps_page_desc">From prototyping to mass production, we leverage advanced technology to meet your exact specifications.</p>
+ </div>
+ </section>
 
-    <main>
-        <!-- Page Title -->
-        <section class="bg-blue-900 text-white py-16">
-            <div class="container mx-auto px-6 text-center">
-                <h1 class="text-4xl md:text-5xl font-bold"><span data-i18n="capabilities.title">Our Manufacturing Capabilities</span></h1>
-                <p class="text-gray-300 mt-4 max-w-2xl mx-auto"><span data-i18n="capabilities.subtitle">From prototyping to mass production, we leverage advanced technology to meet your exact specifications.</span></p>
-            </div>
-        </section>
+ <!-- Materials Section -->
+ <section class="py-20">
+ <div class="container mx-auto px-6">
+ <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="mat_title">Materials We Work With</span></h2>
+ <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+ <!-- Material Card: Steel -->
+ <div class="bg-white p-6 rounded-xl shadow-md text-center">
+ <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+ <span class="text-3xl">🔩</span>
+ </div>
+ <h3 class="text-xl font-bold mb-2"><span data-i18n="mat_steel">Carbon Steel</span></h3>
+ <p class="text-gray-600 text-sm">1018, 1045, 4140 (Chrome Moly)</p>
+ </div>
+ <!-- Material Card: Stainless -->
+ <div class="bg-white p-6 rounded-xl shadow-md text-center">
+ <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+ <span class="text-3xl">✨</span>
+ </div>
+ <h3 class="text-xl font-bold mb-2"><span data-i18n="mat_ss">Stainless Steel</span></h3>
+ <p class="text-gray-600 text-sm">303, 304, 316, 17-4 PH</p>
+ </div>
+ <!-- Material Card: Aluminum -->
+ <div class="bg-white p-6 rounded-xl shadow-md text-center">
+ <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+ <span class="text-3xl">🪙</span>
+ </div>
+ <h3 class="text-xl font-bold mb-2"><span data-i18n="mat_alu">Aluminum</span></h3>
+ <p class="text-gray-600 text-sm">6061-T6, 7075, A380 (Cast)</p>
+ </div>
+ <!-- Material Card: Others -->
+ <div class="bg-white p-6 rounded-xl shadow-md text-center">
+ <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
+ <span class="text-3xl">⚙️</span>
+ </div>
+ <h3 class="text-xl font-bold mb-2"><span data-i18n="mat_other">Other Alloys</span></h3>
+ <p class="text-gray-600 text-sm" data-i18n="mat_special">Brass, Copper, Titanium</p>
+ </div>
+ </div>
+ </div>
+ </section>
 
-        <!-- Materials Section -->
-        <section class="py-20">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="capabilities.materialsTitle">Materials We Work With</span></h2>
-                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-                    <!-- Material Card: Steel -->
-                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-                        <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <span class="text-3xl">🔩</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2"><span data-i18n="capabilities.steel">Carbon Steel</span></h3>
-                        <p class="text-gray-600 text-sm">1018, 1045, 4140 (Chrome Moly)</p>
-                    </div>
-                    <!-- Material Card: Stainless -->
-                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-                        <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <span class="text-3xl">✨</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2"><span data-i18n="capabilities.stainless">Stainless Steel</span></h3>
-                        <p class="text-gray-600 text-sm">303, 304, 316, 17-4 PH</p>
-                    </div>
-                    <!-- Material Card: Aluminum -->
-                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-                        <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <span class="text-3xl">🪙</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2"><span data-i18n="capabilities.aluminum">Aluminum</span></h3>
-                        <p class="text-gray-600 text-sm">6061-T6, 7075, A380 (Cast)</p>
-                    </div>
-                    <!-- Material Card: Others -->
-                    <div class="bg-white p-6 rounded-lg shadow-lg text-center">
-                        <div class="bg-gray-200 w-20 h-20 mx-auto rounded-full flex items-center justify-center mb-4">
-                            <span class="text-3xl">⚙️</span>
-                        </div>
-                        <h3 class="text-xl font-bold mb-2"><span data-i18n="capabilities.otherAlloys">Other Alloys</span></h3>
-                        <p class="text-gray-600 text-sm">Brass, Copper, Titanium</p>
-                    </div>
-                </div>
-            </div>
-        </section>
+ <!-- Detailed Capabilities Table -->
+ <section class="pb-20">
+ <div class="container mx-auto px-6">
+ <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="tech_title">Technical Specifications</span></h2>
+ <div class="overflow-x-auto bg-white rounded-xl shadow-md">
+ <table class="w-full text-left">
+ <thead class="bg-blue-900 text-white">
+ <tr>
+ <th class="p-4"><span data-i18n="tech_process">Process</span></th>
+ <th class="p-4"><span data-i18n="tech_dim">Max Dimensions</span></th>
+ <th class="p-4" data-i18n="tech_tolerance">Tolerance</th>
+ <th class="p-4" data-i18n="tech_roughness">Surface Roughness (Ra)</th>
+ </tr>
+ </thead>
+ <tbody class="divide-y divide-gray-200">
+<tr class="hover:bg-gray-50 even:bg-gray-50">
+<td class="p-4 font-semibold" data-i18n="tech_cnc_milling">CNC Milling</td>
+ <td class="p-4" data-i18n="tech_milling_dimensions">Up to 1500 x 800 mm</td>
+ <td class="p-4">± 0.01 mm</td>
+ <td class="p-4">1.6 - 3.2 μm</td>
+ </tr>
+ <tr class="hover:bg-gray-50 even:bg-gray-50">
+ <td class="p-4 font-semibold" data-i18n="tech_cnc_turning">CNC Turning</td>
+ <td class="p-4" data-i18n="tech_turning_dimensions">Diameter up to 500 mm</td>
+ <td class="p-4" data-i18n="tech_precision_tolerance">± 0.01 mm (precision ± 0.005 mm available)</td>
+ <td class="p-4">0.8 - 1.6 μm</td>
+ </tr>
+ <tr class="hover:bg-gray-50 even:bg-gray-50">
+ <td class="p-4 font-semibold" data-i18n="stamp_title">Stamping</td>
+ <td class="p-4" data-i18n="tech_sheet_thickness">Sheet thickness 0.5 - 10 mm</td>
+ <td class="p-4">± 0.05 mm</td>
+ <td class="p-4">N/A</td>
+ </tr>
+ <tr class="hover:bg-gray-50 even:bg-gray-50">
+ <td class="p-4 font-semibold"><span data-i18n="diecast_title">Die Casting</span></td>
+ <td class="p-4" data-i18n="tech_shot_weight">Shot weight up to 6 kg</td>
+ <td class="p-4">± 0.1 mm</td>
+ <td class="p-4">1.6 - 3.2 μm</td>
+ </tr>
+ </tbody>
+ </table>
+ </div>
+ </div>
+ </section>
 
-        <!-- Detailed Capabilities Table -->
-        <section class="pb-20">
-            <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="capabilities.techTitle">Technical Specifications</span></h2>
-                <div class="overflow-x-auto bg-white rounded-lg shadow-lg">
-                    <table class="w-full text-left">
-                        <thead class="bg-blue-900 text-white">
-                            <tr>
-                                <th class="p-4"><span data-i18n="capabilities.process">Process</span></th>
-                                <th class="p-4"><span data-i18n="capabilities.maxDim">Max Dimensions</span></th>
-                                <th class="p-4"><span data-i18n="capabilities.tolerance">Tolerance</span></th>
-                                <th class="p-4"><span data-i18n="capabilities.roughness">Surface Roughness (Ra)</span></th>
-                            </tr>
-                        </thead>
-                        <tbody class="divide-y divide-gray-200">
-                            <tr class="hover:bg-gray-50">
-                                <td class="p-4 font-semibold"><span data-i18n="capabilities.cncMill">CNC Milling</span></td>
-                                <td class="p-4"><span data-i18n="capabilities.cncMillDim">Up to 2000 x 1000 mm</span></td>
-                                <td class="p-4">± 0.01 mm</td>
-                                <td class="p-4">1.6 - 3.2 μm</td>
-                            </tr>
-                            <tr class="hover:bg-gray-50">
-                                <td class="p-4 font-semibold"><span data-i18n="capabilities.cncTurn">CNC Turning</span></td>
-                                <td class="p-4"><span data-i18n="capabilities.cncTurnDim">Diameter up to 500 mm</span></td>
-                                <td class="p-4">± 0.005 mm</td>
-                                <td class="p-4">0.8 - 1.6 μm</td>
-                            </tr>
-                            <tr class="hover:bg-gray-50">
-                                <td class="p-4 font-semibold"><span data-i18n="capabilities.stamping">Stamping</span></td>
-                                <td class="p-4"><span data-i18n="capabilities.stampingDim">Sheet thickness 0.5 - 10 mm</span></td>
-                                <td class="p-4">± 0.05 mm</td>
-                                <td class="p-4">N/A</td>
-                            </tr>
-                            <tr class="hover:bg-gray-50">
-                                <td class="p-4 font-semibold"><span data-i18n="capabilities.dieCasting">Die Casting</span></td>
-                                <td class="p-4"><span data-i18n="capabilities.dieCastingDim">Shot weight up to 6 kg</span></td>
-                                <td class="p-4">± 0.1 mm</td>
-                                <td class="p-4">1.6 - 3.2 μm</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-            </div>
-        </section>
+ <!-- Surface Finishes -->
+ <section class="py-20 bg-gray-100">
+ <div class="container mx-auto px-6">
+ <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="sf_title">Surface Finishes</span></h2>
+ <div class="flex flex-wrap justify-center gap-4">
+ <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="finish_anodizing">Anodizing (Type II & III)</span></span>
+ <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="cases_tag_powder">Powder Coating</span></span>
+ <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="finish_plating">Zinc / Nickel Plating</span></span>
+ <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="finish_oxide">Black Oxide</span></span>
+ <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="finish_polishing">Polishing / Brushing</span></span>
+ <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="finish_heat">Heat Treatment</span></span>
+ </div>
+ </div>
+ </section>
 
-        <!-- Surface Finishes -->
-        <section class="py-16 bg-gray-100">
-             <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="capabilities.surfaceTitle">Surface Finishes</span></h2>
-                <div class="flex flex-wrap justify-center gap-4">
-                    <span class="bg-white px-5 py-2 rounded-full shadow">Anodizing (Type II & III)</span>
-                    <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="caps.surface.pill2">Powder Coating</span></span>
-                    <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="caps.surface.pill3">Zinc / Nickel Plating</span></span>
-                    <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="caps.surface.pill4">Black Oxide</span></span>
-                    <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="caps.surface.pill5">Polishing / Brushing</span></span>
-                    <span class="bg-white px-5 py-2 rounded-full shadow"><span data-i18n="caps.surface.pill6">Heat Treatment</span></span>
-                </div>
-            </div>
-        </section>
-
-        <!-- Sourcing Service Process -->
-        <section class="py-16 bg-white">
-             <div class="container mx-auto px-6">
-                <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="capabilities.sourcingTitle">Our Sourcing Service Process</span></h2>
-                <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
-                   <div class="p-6">
-                       <h4 class="font-bold text-lg mb-2"><span data-i18n="capabilities.step1Title">1. Drawing Evaluation</span></h4>
-                       <p class="text-gray-600">Analyze your CAD/STP drawings, confirm material & tolerance requirements</p>
-                   </div>
-                   <div class="p-6">
-                       <h4 class="font-bold text-lg mb-2"><span data-i18n="capabilities.step2Title">2. Factory Matching</span></h4>
-                       <p class="text-gray-600"><span data-i18n="capabilities.step2Desc">Screen audited die casting/CNC/stamping factories with matching capacity</span></p>
-                   </div>
-                   <div class="p-6">
-                       <h4 class="font-bold text-lg mb-2">3. Production & QC</h4>
-                       <p class="text-gray-600"><span data-i18n="capabilities.step3Desc">Track production, lab testing & full pre-shipment inspection</span></p>
-                   </div>
-                   <div class="p-6">
-                       <h4 class="font-bold text-lg mb-2"><span data-i18n="capabilities.step4Title">4. Shipment Support</span></h4>
-                       <p class="text-gray-600"><span data-i18n="capabilities.step4Desc">Arrange packaging, logistics & full export document service</span></p>
-                   </div>
-                </div>
-            </div>
+ <!-- Sourcing Service Process -->
+ <section class="py-20 bg-white">
+ <div class="container mx-auto px-6">
+ <h2 class="text-3xl font-bold text-center text-blue-900 mb-12"><span data-i18n="proc_title">Our Sourcing Service Process</span></h2>
+ <div class="grid grid-cols-1 md:grid-cols-4 gap-6 text-center">
+ <div class="p-6">
+ <h4 class="font-bold text-lg mb-2" data-i18n="proc_step1_title">1. Drawing Evaluation</h4>
+ <p class="text-gray-600" data-i18n="proc_step1_desc">Analyze your CAD/STP drawings, confirm material & tolerance requirements</p>
+ </div>
+ <div class="p-6">
+ <h4 class="font-bold text-lg mb-2" data-i18n="proc_step2_title">2. Factory Matching</h4>
+ <p class="text-gray-600" data-i18n="proc_step2_desc">Screen audited die casting/CNC/stamping factories with matching capacity</p>
+ </div>
+ <div class="p-6">
+ <h4 class="font-bold text-lg mb-2" data-i18n="proc_step3_title">3. Production & QC</h4>
+ <p class="text-gray-600" data-i18n="proc_step3_desc">Track production, lab testing & full pre-shipment inspection</p>
+ </div>
+ <div class="p-6">
+ <h4 class="font-bold text-lg mb-2" data-i18n="proc_step4_title">4. Shipment Support</h4>
+ <p class="text-gray-600" data-i18n="proc_step4_desc">Arrange packaging, logistics & full export document service</p>
+ </div>
+ </div>
+ </div>
 </section>
 
-    </main>
+ </main>
 
-    <!-- Footer (Same as index.html) -->
-    <footer class="bg-gray-900 text-gray-400 py-12">
-    <div class="container mx-auto px-6">
-        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div><h3 class="text-xl font-bold text-white mb-4">Red River<span class="text-orange-500"> Hardware </span></h3><p class="text-sm" data-i18n="footer.tagline">Professional metal parts sourcing agent in Dongguan, matching reliable factories, controlling quality and delivery for overseas clients.</p></div>
-            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.quickLinks">Quick Links</h4><ul class="space-y-2"><li><a href="capabilities.html" class="hover:text-orange-500" data-i18n="nav.capabilities">Capabilities</a></li><li><a href="cases.html" class="hover:text-orange-500" data-i18n="nav.cases">Case Studies</a></li><li><a href="contact.html" class="hover:text-orange-500" data-i18n="nav.contact">Contact</a></li></ul></div>
-            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.contactInfo">Contact Info</h4><ul class="space-y-2 text-sm"><li>Email: zhile_luo@163.com</li><li>WhatsApp: +86 185 6615 8445</li><li data-i18n="footer.address">Address: Dongguan, Guangdong, China</li></ul></div>
-            <div><h4 class="text-lg font-semibold text-white mb-4" data-i18n="footer.legal">Legal</h4><ul class="space-y-2"><li><a href="#" class="hover:text-orange-500" data-i18n="footer.privacy">Privacy Policy</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.terms">Terms of Service</a></li><li><a href="#" class="hover:text-orange-500" data-i18n="footer.nda">NDA Agreement</a></li></ul></div>
-        </div>
-        <div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm"><p data-i18n="footer.copyright">(C) 2026 Red River Hardware. All Rights Reserved.</p></div>
-    </div>
+ <!-- Footer (Same as index.html) -->
+ <footer class="bg-gray-900 text-gray-400 py-12">
+ <div class="container mx-auto px-6">
+ <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+<div><h3 class="text-xl font-bold text-white mb-4">Kavuron</h3><p class="text-sm" data-i18n="ftr_tagline">Custom Hardware &amp; Manufacturing Supply Chain for global buyers, from drawings and factory matching to quality control and delivery.</p></div>
+ <div><h4 class="text-lg font-semibold text-white mb-4"><span data-i18n="ftr_quick">Quick Links</span></h4><ul class="space-y-2"><li><a href="capabilities.html" class="hover:text-orange-500" data-i18n="nav_capabilities">Capabilities</a></li><li><a href="cases.html" class="hover:text-orange-500" data-i18n="nav_cases">Case Studies</a></li><li><a href="contact.html" class="hover:text-orange-500" data-i18n="nav_contact">Contact</a></li></ul></div>
+ <div><h4 class="text-lg font-semibold text-white mb-4"><span data-i18n="ftr_contact">Contact Info</span></h4><ul class="space-y-2 text-sm"><li><span data-i18n="label_email">Email</span>: <a href="mailto:zhile_luo@163.com" class="hover:text-orange-500">zhile_luo@163.com</a></li><li><span data-i18n="label_whatsapp">WhatsApp</span>: <a href="https://wa.me/8618566158445" target="_blank" rel="noopener noreferrer" class="hover:text-orange-500">+86 185 6615 8445</a></li><li data-i18n="ftr_address">Address: Dongguan, Guangdong, China</li></ul></div>
+ <div><h4 class="text-lg font-semibold text-white mb-4"><span data-i18n="ftr_legal">Legal</span></h4><ul class="space-y-2"><li><a href="privacy.html" class="hover:text-orange-500"><span data-i18n="ftr_privacy">Privacy Policy</span></a></li><li><a href="terms.html" class="hover:text-orange-500"><span data-i18n="ftr_terms">Terms of Service</span></a></li><li><a href="nda.html" class="hover:text-orange-500"><span data-i18n="ftr_nda">NDA Agreement</span></a></li></ul></div>
+ </div>
+<div class="border-t border-gray-800 mt-8 pt-8 text-center text-sm"><p data-i18n="ftr_rights">(C) 2026 Kavuron. All Rights Reserved.</p></div>
+ </div>
 </footer>
-    <script>
-    (function(){var p=new URLSearchParams(window.location.search).get('lang');if(p&&window.__i18n)window.__i18n.switchTo(p)})();
-    </script>
+<script>
+document.getElementById('mobile-menu-button').addEventListener('click',function(){document.getElementById('mobile-menu').classList.toggle('hidden')});
+</script>
+
+
+
+
+
+
+<script>
+</script>
 </body>
+<script src="assets/js/translate.js"></script>
 </html>
